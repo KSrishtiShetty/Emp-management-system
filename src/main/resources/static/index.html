@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management System</title>
+    
+	<link rel="stylesheet" href="/css/style.css">
+	
+
+</head>
+<body>
+
+<h1>Employee Management System</h1>
+
+<section>
+    <h2>Add Employee</h2>
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="dname" placeholder="Department">
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <input type="number" id="salary" placeholder="Salary">
+    <input type="number" id="age" placeholder="Age">
+    <button onclick="addEmployee()">Save</button>
+</section>
+
+<section>
+    <h2>Get Employee By ID</h2>
+    <input type="number" id="empId" placeholder="Employee ID">
+    <button onclick="getEmployeeById()">Get</button>
+</section>
+
+<section>
+    <h2>All Employees</h2>
+    <button onclick="getAllEmployees()">Fetch All</button>
+    <button onclick="getEmployeesBySalary()">Sort By Salary</button>
+</section>
+
+<section>
+    <h2>Update Employee</h2>
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="dname" placeholder="Department">
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <input type="number" id="salary" placeholder="Salary">
+    <input type="number" id="age" placeholder="Age">
+    <button onclick="updateEmployee()">Save</button>
+</section>
+
+<section>
+    <h2>Filter By Name</h2>
+    <input type="text" id="searchName" placeholder="Enter Name">
+    <button onclick="filterByName()">Search</button>
+</section>
+
+<section>
+    <h2>Delete Employee</h2>
+    <input type="number" id="deleteId" placeholder="Employee ID">
+    <button onclick="deleteEmployee()">Delete</button>
+</section>
+
+<h2>Result</h2>
+<pre id="result"></pre>
+
+
+<script src="/js/script.js"></script>
+</body>
+</html>
